@@ -65,17 +65,7 @@ body {
   }
 }
 
-.status-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 14px 28px 8px;
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--dark);
-  flex-shrink: 0;
-  z-index: 10;
-}
+
 
 /* SCREENS */
 .screen {
@@ -1059,7 +1049,7 @@ body {
 <body>
 
 <div class="phone" id="app">
-  <div class="status-bar"><span id="clock">9:41</span><span>●●●</span></div>
+
 
   <!-- ===== OB 1: Welcome ===== -->
   <div class="screen active" id="screen-ob1">
@@ -1987,13 +1977,7 @@ function closeChat() {
   switchTab('home');
 }
 
-// ==================== CLOCK ====================
-function updateClock() {
-  const now = new Date();
-  document.getElementById('clock').textContent = now.getHours() + ':' + String(now.getMinutes()).padStart(2,'0');
-}
-updateClock();
-setInterval(updateClock, 30000);
+
 </script>
 </body>
 </html>
