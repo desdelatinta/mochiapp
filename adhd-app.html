@@ -38,7 +38,7 @@ body {
   padding: 40px 20px;
 }
 
-/* PHONE SHELL */
+/* PHONE SHELL — mockup en escritorio, pantalla completa en móvil */
 .phone {
   width: 375px;
   height: 780px;
@@ -49,6 +49,20 @@ body {
   position: relative;
   display: flex;
   flex-direction: column;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 0;
+    background: var(--warm-white);
+    align-items: stretch;
+  }
+  .phone {
+    width: 100vw;
+    height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+  }
 }
 
 .status-bar {
